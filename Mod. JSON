@@ -1,0 +1,14 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "ale.autodeco",
+	"name": "Auto Deco",
+	"version": "v1.0.0",
+	"developer": "Ale",
+	"description": "Agrega una sombra a los bloques seleccionados en el editor."
+}
